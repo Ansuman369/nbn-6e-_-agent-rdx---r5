@@ -1,0 +1,7 @@
+{
+  "name": "NBN 6E : AGENT RDX - R5",
+  "description": "A glowing 3D AI agent living in a virtual void, powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
